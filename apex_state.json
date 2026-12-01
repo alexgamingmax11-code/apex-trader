@@ -34,15 +34,15 @@
   ],
   "cooldowns": {},
   "day": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "start_equity": 535.416922026647,
     "halted": false
   },
   "last_signal_candle": {
-    "BTC-EUR": 1795910400,
-    "ETH-EUR": 1795910400
+    "BTC-EUR": 1795996800,
+    "ETH-EUR": 1795996800
   },
-  "last_digest_date": "2026-11-30",
+  "last_digest_date": "2026-12-01",
   "last_hold_email": 0.0,
   "last_fail_email": 0.0,
   "total_fees_eur": 0.8068485322456415,
